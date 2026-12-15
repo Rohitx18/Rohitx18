@@ -15,7 +15,7 @@
 > Senior Associate and AI/ML Engineer specializing in **LLM systems, RAG, agentic workflows, and AI safety**.
 
 - **Experience:** 3+ years building production-grade AI applications
-- **Location:** Gurgaon, India
+- **Location:** Hyderabad, India
 - **Current focus:** Reliable GenAI infrastructure, retrieval quality, and evaluation
 - **Engineering mindset:** Measure latency, validate outputs, add guardrails, automate deployment
 
